@@ -1,0 +1,25 @@
+{
+  "oof_pr_auc": 0.696,
+  "oof_roc_auc": 0.8761,
+  "f1": 0.4483,
+  "threshold": 0.05,
+  "tp": 1502,
+  "fn": 78,
+  "fp": 3619,
+  "tn": 2902,
+  "min_cost": 4929500,
+  "baseline_cost": 63200000,
+  "cost_reduction_pct": 92.2,
+  "fold_pr_aucs": [
+    0.7026,
+    0.7052,
+    0.7076,
+    0.6986,
+    0.7212
+  ],
+  "fold_mean": 0.7071,
+  "fold_std": 0.0077,
+  "test_pr_auc": 0.7042,
+  "test_roc_auc": 0.8907,
+  "test_f1": 0.4428
+}

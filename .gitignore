@@ -1,0 +1,38 @@
+# Data files — too large for GitHub, regenerate with generate_data.py
+train.csv
+test.csv
+test_labels.csv
+
+# Generated charts (reproduced by running the notebook)
+*.png
+
+# Model artifacts
+*.pkl
+*.joblib
+*.model
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
